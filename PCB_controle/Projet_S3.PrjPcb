@@ -84,7 +84,7 @@ GenerateClassCluster=0
 DocumentUniqueId=
 
 [Document3]
-DocumentPath=..\..\..\..\..\..\..\Desktop\Québez\PCB et HTML\Projet OVEN\Phase 2 - Design PCB\OvenProject Altium\arduino-footprint-altium-master\arduino-footprint-altium-master\Arduino.IntLib
+DocumentPath=..\..\..\..\Desktop\Québez\PCB et HTML\Projet OVEN\Phase 2 - Design PCB\OvenProject Altium\arduino-footprint-altium-master\arduino-footprint-altium-master\Arduino.IntLib
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
@@ -133,6 +133,10 @@ ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=UADWXGQY
+
+[GeneratedDocument1]
+DocumentPath=Project Outputs for Projet_S3\Design Rule Check - PCB1.html
+DItemRevisionGUID=
 
 [Configuration1]
 Name=Sources
@@ -1089,6 +1093,8 @@ Type162=1
 Type163=1
 Type164=1
 Type165=2
+Type166=2
+Type167=2
 
 [ERC Connection Matrix]
 L1=NNNNNNNNNNNWNNNWW
