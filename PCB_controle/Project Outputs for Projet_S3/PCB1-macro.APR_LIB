@@ -1,0 +1,9 @@
+G04:AMPARAMS|DCode=35|XSize=59.1mil|YSize=59.1mil|CornerRadius=7.4mil|HoleSize=0mil|Usage=FLASHONLY|Rotation=0.000|XOffset=0mil|YOffset=0mil|HoleType=Round|Shape=RoundedRectangle|*
+%AMROUNDEDRECTD35*
+21,1,0.0591,0.0443,0,0,0.0*
+21,1,0.0443,0.0591,0,0,0.0*
+1,1,0.0148,0.0221,-0.0221*
+1,1,0.0148,-0.0221,-0.0221*
+1,1,0.0148,-0.0221,0.0221*
+1,1,0.0148,0.0221,0.0221*
+%

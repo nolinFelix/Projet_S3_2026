@@ -1,0 +1,53 @@
+Altium Designer Pick and Place Locations
+C:\Users\Laurent\Projet_S3_2026\PCB_controle\Project Outputs for Projet_S3\Pick Place for PCB1.csv
+
+========================================================================================================================
+File Design Information:
+
+Date:       12-11-26
+Time:       12:50
+Revision:   9346e78ee2016eb905b7d57003d9e94899377b99
+Variant:    No variations
+Units used: mil
+
+"Designator","Comment","Layer","Footprint","Center-X(mil)","Center-Y(mil)","Rotation","Description"
+"C3","RCER71H106MWK1H03B","TopLayer","FP-RCEWM1-MFG","2877.953","1145.669","0","Cap Ceramic 10uF 50V X7R ±20% Radial 5mm +125°C Automotive Ammo Pack"
+"J1","CT3151-2","TopLayer","CALTEST_CT3151-2","2240.157","3673.229","270","Banana Jack Connector Standard Banana Solder Red"
+"R3","10K","TopLayer","TRIM_WH148-1A-2-18T-L20","1767.716","1456.692","270","16mm Rotary Potentiometers"
+"R4","Res2","TopLayer","AXIAL-0.4","3909.448","2275.590","0","Resistor"
+"Q1","IRFZ34NPBF","TopLayer","FP-PG-TO220-3-MFG","3913.386","2511.614","90","MOSFET N-CH 55V 29A TO220AB"
+"D4","1N5819-E3/54","TopLayer","FP-1N5819-E3-54-MFG","3888.268","2799.212","0","DIODE SCHOTTKY 40V 1A DO204AL"
+"XF1","3557-2","TopLayer","KSTN-3557-2","3757.874","3649.607","0","FUSE HOLDER, PCB MOUNT, 500VAC, 20A, ROHS"
+"Q3","IRFZ34NPBF","TopLayer","FP-PG-TO220-3-MFG","3175.590","2527.560","90","MOSFET N-CH 55V 29A TO220AB"
+"U1","HIP4081AIPZ","TopLayer","DIP762W46P254L2590H533Q20_E20_3_N","2216.930","2437.402","0","Driver 2.5A 4-OUT Hi/Lo Side Full Brdg/Half Brdg Inv/Non-Inv Automotive 20-Pin PDIP Tube"
+"TP8","TPAD6R","TopLayer","TP06R","4629.921","2255.905","90","0.6mm round"
+"TP7","TPAD6R","TopLayer","TP06R","4637.796","2566.930","90","0.6mm round"
+"TP6","TPAD6R","TopLayer","TP06R","2102.362","1649.606","90","0.6mm round"
+"TP5","TPAD6R","TopLayer","TP06R","2122.400","1271.668","90","0.6mm round"
+"TP4","TPAD6R","TopLayer","TP06R","1818.898","2688.978","90","0.6mm round"
+"TP3","TPAD6R","TopLayer","TP06R","1826.772","2893.700","90","0.6mm round"
+"TP2","TPAD6R","TopLayer","TP06R","1807.086","2007.874","90","0.6mm round"
+"TP1","TPAD6R","TopLayer","TP06R","1818.898","2275.592","90","0.6mm round"
+"RT1","NTCLE203E3103FB0","TopLayer","VARRB254W40L360T300H900","2866.141","1334.647","180","NTC Thermistors,NTC Ni 0.4 lead 10K 1% bulk e3 | Vishay Dale NTCLE203E3103FB0"
+"R8","Res2","TopLayer","AXIAL-0.4","3161.418","2035.434","0","Resistor"
+"R7","Res2","TopLayer","AXIAL-0.4","3165.354","2287.402","180","Resistor"
+"R6","Res2","TopLayer","AXIAL-0.4","2464.566","1271.654","180","Resistor"
+"R5","Res2","TopLayer","AXIAL-0.4","3901.574","2039.370","0","Resistor"
+"R2","Res2","TopLayer","AXIAL-0.4","2460.630","1716.536","180","Resistor"
+"R1","Res2","TopLayer","AXIAL-0.4","2460.630","1496.064","180","Resistor"
+"Q4","IRFZ34NPBF","TopLayer","FP-PG-TO220-3-MFG","3153.544","1807.284","270","MOSFET N-CH 55V 29A TO220AB"
+"Q2","IRFZ34NPBF","TopLayer","FP-PG-TO220-3-MFG","3907.874","1838.582","270","MOSFET N-CH 55V 29A TO220AB"
+"P2","Header 12","TopLayer","HDR1X12","1594.488","2524.016","90","Header, 12-Pin"
+"J4","CT3151-2","TopLayer","CALTEST_CT3151-2","4730.709","1797.638","180","Banana Jack Connector Standard Banana Solder Red"
+"J3","CT3151-2","TopLayer","CALTEST_CT3151-2","4734.646","3029.134","180","Banana Jack Connector Standard Banana Solder Red"
+"J2","CT3151-2","TopLayer","CALTEST_CT3151-2","2874.015","3685.039","270","Banana Jack Connector Standard Banana Solder Red"
+"D9","1N5819-E3/54","TopLayer","FP-1N5819-E3-54-MFG","3149.606","1566.930","180","DIODE SCHOTTKY 40V 1A DO204AL"
+"D8","1N5819-E3/54","TopLayer","FP-1N5819-E3-54-MFG","3152.048","2803.150","0","DIODE SCHOTTKY 40V 1A DO204AL"
+"D7","5KP24A-E3/54","TopLayer","FP-P600-MFG","3669.291","1220.472","180","5KP24A-E3/54 5000 W 24 V Uni DirectionalThrough Hole Transient Voltage Suppressor Diode"
+"D6","5KP24A-E3/54","TopLayer","FP-P600-MFG","3686.692","3110.236","180","5KP24A-E3/54 5000 W 24 V Uni DirectionalThrough Hole Transient Voltage Suppressor Diode"
+"D5","1N5819-E3/54","TopLayer","FP-1N5819-E3-54-MFG","3881.890","1566.930","180","DIODE SCHOTTKY 40V 1A DO204AL"
+"D3","1N4148WS","TopLayer","FAIR-SOD-323_V","4275.591","3523.622","90","Small Signal Diode, 75 V, 0.15 A, -55 to 150 degC, 2-Pin SOD-323, RoHS, Tape and Reel"
+"D2","1N4148WS","TopLayer","FAIR-SOD-323_V","2559.055","2586.614","0","Small Signal Diode, 75 V, 0.15 A, -55 to 150 degC, 2-Pin SOD-323, RoHS, Tape and Reel"
+"D1","1N4148WS","TopLayer","FAIR-SOD-323_V","2539.370","2976.379","90","Small Signal Diode, 75 V, 0.15 A, -55 to 150 degC, 2-Pin SOD-323, RoHS, Tape and Reel"
+"C1","47nF","TopLayer","CAPC17595_95N_KEM","2614.173","2421.260","90","SMD Comm X7R, Ceramic, 0.047 uF, 10%, 50 VDC, X7R, SMD, MLCC, Temperature Stable, Class II, 0603"
+"C2","47nF","TopLayer","CAPC17595_95N_KEM","2212.599","3039.370","180","SMD Comm X7R, Ceramic, 0.047 uF, 10%, 50 VDC, X7R, SMD, MLCC, Temperature Stable, Class II, 0603"
